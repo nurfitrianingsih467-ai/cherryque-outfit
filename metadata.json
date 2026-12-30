@@ -1,0 +1,6 @@
+{
+  "name": "Cherryque Outfit",
+  "description": "Toko online fashion wanita Cherryque Outfit — Gaya Kasual Feminin untuk Setiap Harimu. Dilengkapi katalog 30 produk dengan foto varian warna, panduan ukuran, keranjang belanja, checkout tamu dan member, pelacakan pesanan, riwayat pesanan, serta panel admin terintegrasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
