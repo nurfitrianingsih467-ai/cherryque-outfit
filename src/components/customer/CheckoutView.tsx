@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { ArrowLeft, CheckCircle2, UserCheck } from 'lucide-react';
+import { ArrowLeft, CheckCircle2, QrCode, UserCheck } from 'lucide-react';
+import { QRCodeSVG } from 'qrcode.react';
 import {
   PAYMENT_METHODS,
   SHIPPING_METHODS,
@@ -9,8 +10,10 @@ import {
   type ShippingMethod,
   type UserProfile,
 } from '../../types';
+import { STORE_CONFIG } from '../../config/storeConfig';
 import { formatRupiah, formatTanggalID } from '../../utils/format';
 import { ProductVisual } from '../ProductVisual';
+import { PaymentInstructionCard } from './PaymentInstructionCard';
 import { api } from '../../api/client';
 
 interface CheckoutViewProps {
@@ -61,6 +64,12 @@ export const CheckoutView: React.FC<CheckoutViewProps> = ({
     setCustomerPhone((prev) => prev || user.phone || '');
     setShippingAddress((prev) => prev || user.address || '');
   }, [user]);
+
+  useEffect(() => {
+    if (confirmedOrder) {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  }, [confirmedOrder]);
 
   const selectedShipping =
     SHIPPING_METHODS.find((m) => m.id === shippingMethod) || SHIPPING_METHODS[0];
@@ -118,6 +127,8 @@ export const CheckoutView: React.FC<CheckoutViewProps> = ({
               </span>
             </div>
           </div>
+
+          <PaymentInstructionCard order={confirmedOrder} onNotify={onNotify} />
 
           <div className="mt-7 flex flex-col sm:flex-row gap-3 justify-center">
             {isGuestOrder ? (
@@ -389,6 +400,41 @@ export const CheckoutView: React.FC<CheckoutViewProps> = ({
                 </button>
               ))}
             </div>
+
+            {paymentMethod === 'QRIS' && (
+              <div className="mt-2 p-4 rounded-xl border border-[#EADCE0] bg-[#FFFDFB] flex flex-col sm:flex-row items-center gap-4">
+                <div className="shrink-0 p-2 rounded-xl bg-white border border-[#EFE3E6]">
+                  {STORE_CONFIG.paymentAccounts.qrisMerchantImage ? (
+                    <img
+                      src={STORE_CONFIG.paymentAccounts.qrisMerchantImage}
+                      alt={`Pratinjau QRIS ${STORE_CONFIG.brandName}`}
+                      className="w-[104px] h-[104px] object-contain"
+                    />
+                  ) : (
+                    <QRCodeSVG
+                      value={`QRIS|${STORE_CONFIG.paymentAccounts.qrisMerchantName}|NMID:${STORE_CONFIG.paymentAccounts.qrisNmid}|PREVIEW|TOTAL:${grandTotal}`}
+                      size={104}
+                      level="M"
+                      fgColor="#2E272A"
+                      bgColor="#FFFFFF"
+                    />
+                  )}
+                </div>
+                <div className="text-center sm:text-left space-y-1">
+                  <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#A33D61]">
+                    <QrCode className="w-3.5 h-3.5" />
+                    <span>Pratinjau QRIS · {STORE_CONFIG.paymentAccounts.qrisMerchantName}</span>
+                  </div>
+                  <p className="text-xs text-[#4E4146] leading-relaxed">
+                    Kode QRIS final beserta <strong>nomor pesanan</strong> dan nominal{' '}
+                    <strong className="tabular-nums">{formatRupiah(grandTotal)}</strong> (serta tombol unduh gambar) akan langsung ditampilkan begitu kamu menekan tombol <strong>Buat Pesanan</strong>.
+                  </p>
+                  <p className="text-[11px] text-[#594B50]">
+                    NMID: {STORE_CONFIG.paymentAccounts.qrisNmid} · {STORE_CONFIG.paymentAccounts.qrisCity}
+                  </p>
+                </div>
+              </div>
+            )}
           </div>
         </div>
 

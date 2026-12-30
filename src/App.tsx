@@ -830,6 +830,7 @@ export default function App() {
               navigateCustomer('track');
             }}
             onBrowse={() => navigateCustomer('catalog')}
+            onNotify={notify}
           />
         )}
 

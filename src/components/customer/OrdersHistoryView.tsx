@@ -1,8 +1,9 @@
-import React from 'react';
-import { PackageCheck } from 'lucide-react';
+import React, { useState } from 'react';
+import { ChevronDown, ChevronUp, PackageCheck, QrCode, Wallet } from 'lucide-react';
 import type { Order, UserProfile } from '../../types';
 import { formatRupiah, formatTanggalID, getStatusStyle } from '../../utils/format';
 import { ProductVisual } from '../ProductVisual';
+import { PaymentInstructionCard } from './PaymentInstructionCard';
 
 interface OrdersHistoryViewProps {
   user: UserProfile | null;
@@ -11,6 +12,7 @@ interface OrdersHistoryViewProps {
   onRequireLogin: () => void;
   onTrackGuest: () => void;
   onBrowse: () => void;
+  onNotify?: (type: 'success' | 'error' | 'info', text: string) => void;
 }
 
 export const OrdersHistoryView: React.FC<OrdersHistoryViewProps> = ({
@@ -20,7 +22,9 @@ export const OrdersHistoryView: React.FC<OrdersHistoryViewProps> = ({
   onRequireLogin,
   onTrackGuest,
   onBrowse,
+  onNotify,
 }) => {
+  const [expandedOrderId, setExpandedOrderId] = useState<string | null>(null);
   if (!user) {
     return (
       <section className="max-w-xl mx-auto px-4 sm:px-6 py-14 text-center animate-soft-reveal">
@@ -137,11 +141,40 @@ export const OrdersHistoryView: React.FC<OrdersHistoryViewProps> = ({
               </div>
 
               <div className="px-5 py-3.5 bg-[#FFFBF9] border-t border-[#F2E7EA] flex flex-wrap items-center justify-between gap-3 text-xs sm:text-sm">
-                <span className="text-[#6E5F65]">
-                  Pembayaran: <strong className="text-[#333333]">{order.paymentMethod}</strong>
-                  {' · '}
-                  Pengiriman: <strong className="text-[#333333]">{order.shippingMethod}</strong>
-                </span>
+                <div className="flex flex-wrap items-center gap-3">
+                  <span className="text-[#6E5F65]">
+                    Pembayaran: <strong className="text-[#333333]">{order.paymentMethod}</strong>
+                    {' · '}
+                    Pengiriman: <strong className="text-[#333333]">{order.shippingMethod}</strong>
+                  </span>
+                  {order.status === 'Menunggu Pembayaran' && order.paymentMethod !== 'COD' && (
+                    <button
+                      type="button"
+                      onClick={() =>
+                        setExpandedOrderId((prev) => (prev === order.id ? null : order.id))
+                      }
+                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-[#C4557B] bg-white hover:bg-[#FDEFF3] text-[#A33D61] text-xs font-semibold transition-colors cursor-pointer"
+                    >
+                      {order.paymentMethod === 'QRIS' ? (
+                        <QrCode className="w-3.5 h-3.5" />
+                      ) : (
+                        <Wallet className="w-3.5 h-3.5" />
+                      )}
+                      {order.paymentMethod === 'QRIS'
+                        ? expandedOrderId === order.id
+                          ? 'Sembunyikan QRIS'
+                          : 'Lihat Kode QRIS'
+                        : expandedOrderId === order.id
+                        ? 'Sembunyikan Pembayaran'
+                        : 'Bayar Sekarang'}
+                      {expandedOrderId === order.id ? (
+                        <ChevronUp className="w-3.5 h-3.5" />
+                      ) : (
+                        <ChevronDown className="w-3.5 h-3.5" />
+                      )}
+                    </button>
+                  )}
+                </div>
                 <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs sm:text-sm tabular-nums">
                   <span className="text-[#6E5F65]">
                     Subtotal: <strong className="text-[#333333]">{formatRupiah(order.subtotal)}</strong>
@@ -157,6 +190,14 @@ export const OrdersHistoryView: React.FC<OrdersHistoryViewProps> = ({
                   </span>
                 </div>
               </div>
+
+              {order.status === 'Menunggu Pembayaran' &&
+                order.paymentMethod !== 'COD' &&
+                expandedOrderId === order.id && (
+                  <div className="px-5 pb-5 border-t border-[#F2E7EA] bg-white">
+                    <PaymentInstructionCard order={order} onNotify={onNotify} />
+                  </div>
+                )}
             </article>
           ))}
         </div>

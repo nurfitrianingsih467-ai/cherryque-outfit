@@ -13,6 +13,7 @@ import { api } from '../../api/client';
 import { STORE_CONFIG } from '../../config/storeConfig';
 import { formatRupiah, formatTanggalID, getStatusStyle } from '../../utils/format';
 import { ProductVisual } from '../ProductVisual';
+import { PaymentInstructionCard } from './PaymentInstructionCard';
 
 interface TrackOrderViewProps {
   initialOrderNumber?: string;
@@ -328,6 +329,11 @@ export const TrackOrderView: React.FC<TrackOrderViewProps> = ({
               Tanya via WhatsApp
             </a>
           </div>
+          {trackedOrder.status === 'Menunggu Pembayaran' && (
+            <div className="px-5 sm:px-6 pb-6 border-t border-[#F2E7EA] bg-white">
+              <PaymentInstructionCard order={trackedOrder} />
+            </div>
+          )}
         </div>
       )}
 

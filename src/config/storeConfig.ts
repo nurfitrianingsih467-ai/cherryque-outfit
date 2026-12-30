@@ -64,6 +64,20 @@ export const STORE_CONFIG = {
     { id: 'ewallet', label: 'E-Wallet (GoPay, DANA, OVO)' },
     { id: 'cod', label: 'COD (Bayar di Tempat)' },
   ],
+  paymentAccounts: {
+    /** Opsional: isi dengan '/images/qris-toko.png' jika ingin memakai gambar QRIS merchant asli */
+    qrisMerchantImage: '',
+    qrisMerchantName: 'CHERRYQUE OUTFIT',
+    qrisCity: 'BANDUNG',
+    qrisNmid: 'ID1026000891234',
+    ewalletNumber: '0812-3456-7890',
+    ewalletName: 'Cherryque Outfit',
+    bankAccounts: [
+      { bank: 'BCA', number: '8801234567890', holder: 'Cherryque Outfit' },
+      { bank: 'Mandiri', number: '1310012345678', holder: 'Cherryque Outfit' },
+      { bank: 'BNI', number: '0987654321012', holder: 'Cherryque Outfit' },
+    ],
+  },
 } as const;
 
 export const POLICY_LIST: PolicyDefinition[] = [
