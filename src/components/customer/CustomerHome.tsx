@@ -12,7 +12,7 @@ interface CustomerHomeProps {
   onSelectProduct: (product: Product) => void;
 }
 
-const HERO_IMAGE = '/src/assets/images/hero_cherryque_editorial_1798538888587.jpg';
+const HERO_IMAGE = '/images/hero_cherryque_editorial_1798538888587.jpg';
 
 const ProductSkeletonRow: React.FC = () => (
   <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6">

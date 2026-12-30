@@ -10,8 +10,17 @@ import type {
   ShippingMethod,
   UserProfile,
 } from '../types';
+import { localFallbackApi } from './localFallback';
 
 const TOKEN_KEY = 'cherryque_auth_token';
+
+/**
+ * Automatic runtime detection:
+ * - When Express backend (/api/*) is reachable and returns JSON, use it directly.
+ * - On static hosts like Vercel (where /api returns HTML SPA rewrite, 404 non-JSON,
+ *   405, 502/503/504, or network error), seamlessly switch to staticCatalog + localStorage.
+ */
+let backendMode: 'auto' | 'remote' | 'local' = 'auto';
 
 export function getStoredToken(): string | null {
   try {
@@ -30,8 +39,22 @@ export function setStoredToken(token: string | null) {
   }
 }
 
-async function request<T>(path: string, options: RequestInit = {}): Promise<T> {
-  const token = getStoredToken();
+function isLocalToken(token: string | null): boolean {
+  return Boolean(token && token.startsWith('local_'));
+}
+
+async function runWithFallback<T>(
+  path: string,
+  options: RequestInit,
+  fallback: () => T | Promise<T>,
+  overrideToken?: string
+): Promise<T> {
+  const token = overrideToken ?? getStoredToken();
+
+  if (backendMode === 'local' || isLocalToken(token)) {
+    return await fallback();
+  }
+
   const headers: Record<string, string> = {
     'Content-Type': 'application/json',
     ...((options.headers as Record<string, string>) || {}),
@@ -40,12 +63,33 @@ async function request<T>(path: string, options: RequestInit = {}): Promise<T> {
     headers.Authorization = `Bearer ${token}`;
   }
 
-  const res = await fetch(path, {
-    ...options,
-    headers,
-  });
+  let res: Response;
+  try {
+    res = await fetch(path, {
+      ...options,
+      headers,
+    });
+  } catch {
+    backendMode = 'local';
+    return await fallback();
+  }
 
-  const data = await res.json().catch(() => ({}));
+  const contentType = res.headers.get('content-type') || '';
+  const isJson = contentType.includes('application/json');
+
+  // Vercel static SPA rewrites return HTML (200/404) instead of JSON for /api/*
+  if (!isJson || res.status === 405 || res.status === 502 || res.status === 503 || res.status === 504) {
+    backendMode = 'local';
+    return await fallback();
+  }
+
+  backendMode = 'remote';
+  const data = await res.json().catch(() => null);
+  if (!data) {
+    backendMode = 'local';
+    return await fallback();
+  }
+
   if (!res.ok) {
     const err = new Error(data?.message || 'Terjadi kesalahan saat menghubungi server.');
     (err as Error & { status?: number }).status = res.status;
@@ -56,7 +100,12 @@ async function request<T>(path: string, options: RequestInit = {}): Promise<T> {
 
 export const api = {
   // Public
-  getCategories: () => request<(Category & { productCount: number })[]>('/api/categories'),
+  getCategories: () =>
+    runWithFallback<(Category & { productCount: number })[]>(
+      '/api/categories',
+      {},
+      () => localFallbackApi.getCategories()
+    ),
   getProducts: (params?: {
     search?: string;
     category?: string;
@@ -71,9 +120,18 @@ export const api = {
     if (params?.maxPrice) q.set('maxPrice', String(params.maxPrice));
     if (params?.sort) q.set('sort', params.sort);
     const qs = q.toString();
-    return request<Product[]>(`/api/products${qs ? `?${qs}` : ''}`);
+    return runWithFallback<Product[]>(
+      `/api/products${qs ? `?${qs}` : ''}`,
+      {},
+      () => localFallbackApi.getProducts(params)
+    );
   },
-  getProductById: (id: string) => request<Product>(`/api/products/${encodeURIComponent(id)}`),
+  getProductById: (id: string) =>
+    runWithFallback<Product>(
+      `/api/products/${encodeURIComponent(id)}`,
+      {},
+      () => localFallbackApi.getProductById(id)
+    ),
 
   // Auth
   register: (payload: {
@@ -82,26 +140,49 @@ export const api = {
     password: string;
     phone: string;
     address: string;
-  }) => request<{ token: string; user: UserProfile; message: string }>('/api/auth/register', {
-    method: 'POST',
-    body: JSON.stringify(payload),
-  }),
+  }) =>
+    runWithFallback<{ token: string; user: UserProfile; message: string }>(
+      '/api/auth/register',
+      {
+        method: 'POST',
+        body: JSON.stringify(payload),
+      },
+      () => localFallbackApi.register(payload)
+    ),
   login: (email: string, password: string) =>
-    request<{ token: string; user: UserProfile; message: string }>('/api/auth/login', {
-      method: 'POST',
-      body: JSON.stringify({ email, password }),
-    }),
+    runWithFallback<{ token: string; user: UserProfile; message: string }>(
+      '/api/auth/login',
+      {
+        method: 'POST',
+        body: JSON.stringify({ email, password }),
+      },
+      () => localFallbackApi.login(email, password)
+    ),
   logout: (overrideToken?: string) =>
-    request<{ message: string }>('/api/auth/logout', {
-      method: 'POST',
-      headers: overrideToken ? { Authorization: `Bearer ${overrideToken}` } : undefined,
-    }),
-  me: () => request<{ user: UserProfile }>('/api/auth/me'),
+    runWithFallback<{ message: string }>(
+      '/api/auth/logout',
+      {
+        method: 'POST',
+        headers: overrideToken ? { Authorization: `Bearer ${overrideToken}` } : undefined,
+      },
+      () => localFallbackApi.logout(overrideToken ?? getStoredToken()),
+      overrideToken
+    ),
+  me: () =>
+    runWithFallback<{ user: UserProfile }>(
+      '/api/auth/me',
+      {},
+      () => localFallbackApi.me(getStoredToken())
+    ),
   updateProfile: (payload: { name: string; phone: string; address: string }) =>
-    request<{ user: UserProfile; message: string }>('/api/auth/profile', {
-      method: 'PUT',
-      body: JSON.stringify(payload),
-    }),
+    runWithFallback<{ user: UserProfile; message: string }>(
+      '/api/auth/profile',
+      {
+        method: 'PUT',
+        body: JSON.stringify(payload),
+      },
+      () => localFallbackApi.updateProfile(getStoredToken(), payload)
+    ),
 
   // Customer Orders
   createOrder: (payload: {
@@ -115,63 +196,113 @@ export const api = {
     clientRequestId?: string;
     items: { productId: string; size: string; color: string; quantity: number }[];
   }) =>
-    request<{ order: Order; message: string }>('/api/orders', {
-      method: 'POST',
-      body: JSON.stringify(payload),
-    }),
+    runWithFallback<{ order: Order; message: string }>(
+      '/api/orders',
+      {
+        method: 'POST',
+        body: JSON.stringify(payload),
+      },
+      () => localFallbackApi.createOrder(getStoredToken(), payload)
+    ),
   trackOrder: (orderNumber: string, email: string) =>
-    request<{ order: Order }>('/api/orders/track', {
-      method: 'POST',
-      body: JSON.stringify({ orderNumber, email }),
-    }),
-  getMyOrders: () => request<Order[]>('/api/orders/my'),
+    runWithFallback<{ order: Order }>(
+      '/api/orders/track',
+      {
+        method: 'POST',
+        body: JSON.stringify({ orderNumber, email }),
+      },
+      () => localFallbackApi.trackOrder(orderNumber, email)
+    ),
+  getMyOrders: () =>
+    runWithFallback<Order[]>(
+      '/api/orders/my',
+      {},
+      () => localFallbackApi.getMyOrders(getStoredToken())
+    ),
 
   // Admin
-  adminDashboard: () => request<DashboardSummary>('/api/admin/dashboard'),
-  adminProducts: () => request<Product[]>('/api/admin/products'),
+  adminDashboard: () =>
+    runWithFallback<DashboardSummary>(
+      '/api/admin/dashboard',
+      {},
+      () => localFallbackApi.adminDashboard(getStoredToken())
+    ),
+  adminProducts: () =>
+    runWithFallback<Product[]>(
+      '/api/admin/products',
+      {},
+      () => localFallbackApi.adminProducts(getStoredToken())
+    ),
   adminCreateProduct: (payload: Partial<Product>) =>
-    request<{ product: Product; message: string }>('/api/admin/products', {
-      method: 'POST',
-      body: JSON.stringify(payload),
-    }),
+    runWithFallback<{ product: Product; message: string }>(
+      '/api/admin/products',
+      {
+        method: 'POST',
+        body: JSON.stringify(payload),
+      },
+      () => localFallbackApi.adminCreateProduct(getStoredToken(), payload)
+    ),
   adminUpdateProduct: (id: string, payload: Partial<Product>) =>
-    request<{ product: Product; message: string }>(`/api/admin/products/${encodeURIComponent(id)}`, {
-      method: 'PUT',
-      body: JSON.stringify(payload),
-    }),
+    runWithFallback<{ product: Product; message: string }>(
+      `/api/admin/products/${encodeURIComponent(id)}`,
+      {
+        method: 'PUT',
+        body: JSON.stringify(payload),
+      },
+      () => localFallbackApi.adminUpdateProduct(getStoredToken(), id, payload)
+    ),
   adminDeleteProduct: (id: string) =>
-    request<{ message: string }>(`/api/admin/products/${encodeURIComponent(id)}`, {
-      method: 'DELETE',
-    }),
+    runWithFallback<{ message: string }>(
+      `/api/admin/products/${encodeURIComponent(id)}`,
+      {
+        method: 'DELETE',
+      },
+      () => localFallbackApi.adminDeleteProduct(getStoredToken(), id)
+    ),
   adminUploadImage: (dataUrl: string) =>
-    request<{ url: string; message: string }>('/api/admin/upload', {
-      method: 'POST',
-      body: JSON.stringify({ dataUrl }),
-    }),
+    runWithFallback<{ url: string; message: string }>(
+      '/api/admin/upload',
+      {
+        method: 'POST',
+        body: JSON.stringify({ dataUrl }),
+      },
+      () => localFallbackApi.adminUploadImage(getStoredToken(), dataUrl)
+    ),
   adminOrders: (params?: { status?: string; type?: string; search?: string }) => {
     const q = new URLSearchParams();
     if (params?.status) q.set('status', params.status);
     if (params?.type) q.set('type', params.type);
     if (params?.search) q.set('search', params.search);
     const qs = q.toString();
-    return request<Order[]>(`/api/admin/orders${qs ? `?${qs}` : ''}`);
+    return runWithFallback<Order[]>(
+      `/api/admin/orders${qs ? `?${qs}` : ''}`,
+      {},
+      () => localFallbackApi.adminOrders(getStoredToken(), params)
+    );
   },
   adminUpdateOrderStatus: (id: string, status: OrderStatus) =>
-    request<{ order: Order; message: string }>(
+    runWithFallback<{ order: Order; message: string }>(
       `/api/admin/orders/${encodeURIComponent(id)}/status`,
       {
         method: 'PATCH',
         body: JSON.stringify({ status }),
-      }
+      },
+      () => localFallbackApi.adminUpdateOrderStatus(getStoredToken(), id, status)
     ),
-  adminCustomers: () => request<CustomerSummary[]>('/api/admin/customers'),
+  adminCustomers: () =>
+    runWithFallback<CustomerSummary[]>(
+      '/api/admin/customers',
+      {},
+      () => localFallbackApi.adminCustomers(getStoredToken())
+    ),
   adminUpdateCustomer: (id: string, payload: { name: string; phone: string; address: string }) =>
-    request<{ user: UserProfile; message: string }>(
+    runWithFallback<{ user: UserProfile; message: string }>(
       `/api/admin/customers/${encodeURIComponent(id)}`,
       {
         method: 'PUT',
         body: JSON.stringify(payload),
-      }
+      },
+      () => localFallbackApi.adminUpdateCustomer(getStoredToken(), id, payload)
     ),
   adminReports: (params?: {
     period?: string;
@@ -183,6 +314,10 @@ export const api = {
     if (params?.startDate) q.set('startDate', params.startDate);
     if (params?.endDate) q.set('endDate', params.endDate);
     const qs = q.toString();
-    return request<SalesReport>(`/api/admin/reports${qs ? `?${qs}` : ''}`);
+    return runWithFallback<SalesReport>(
+      `/api/admin/reports${qs ? `?${qs}` : ''}`,
+      {},
+      () => localFallbackApi.adminReports(getStoredToken(), params)
+    );
   },
 };

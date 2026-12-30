@@ -221,7 +221,7 @@
       "category": "Blouse",
       "price": 59000,
       "description": "Blouse polos bergaya Korea dengan kerah bulat rapi dan potongan jatuh yang ringan. Menggunakan bahan katun poplin halus yang sejuk di kulit, sangat cocok untuk kuliah maupun aktivitas harian di kantor.",
-      "imageUrl": "/src/assets/images/prod_basic_korean_blouse_1798539725279.jpg",
+      "imageUrl": "/images/prod_basic_korean_blouse_1798539725279.jpg",
       "artworkKey": "basic_korean_blouse",
       "sizes": [
         "S",
@@ -251,8 +251,8 @@
       "createdAt": "2026-11-12T09:00:00.000Z",
       "updatedAt": "2026-12-29T10:38:57.457Z",
       "variantImages": {
-        "Merah Muda Lembut": "/src/assets/images/cq01_soft_pink_1798643551235.jpg",
-        "Sage Lembut": "/src/assets/images/cq01_sage_1798643553073.jpg"
+        "Merah Muda Lembut": "/images/cq01_soft_pink_1798643551235.jpg",
+        "Sage Lembut": "/images/cq01_sage_1798643553073.jpg"
       }
     },
     {
@@ -261,7 +261,7 @@
       "category": "Blouse",
       "price": 75000,
       "description": "Blouse lengan balon lembut yang memberi siluet bahu manis dan feminin. Dilengkapi manset karet nyaman serta bahan linen blend yang tidak mudah kusut untuk menemani hangout akhir pekan.",
-      "imageUrl": "/src/assets/images/prod_puff_blouse_1798539570799.jpg",
+      "imageUrl": "/images/prod_puff_blouse_1798539570799.jpg",
       "artworkKey": "puff_sleeve_blouse",
       "sizes": [
         "S",
@@ -291,8 +291,8 @@
       "createdAt": "2026-11-10T09:00:00.000Z",
       "updatedAt": "2026-12-29T10:38:57.457Z",
       "variantImages": {
-        "Krem Lembut": "/src/assets/images/cq02_cream_1798643552626.jpg",
-        "Biru Langit": "/src/assets/images/cq02_sky_blue_1798643554450.jpg"
+        "Krem Lembut": "/images/cq02_cream_1798643552626.jpg",
+        "Biru Langit": "/images/cq02_sky_blue_1798643554450.jpg"
       }
     },
     {
@@ -301,7 +301,7 @@
       "category": "Blouse",
       "price": 79000,
       "description": "Blouse sifon lembut dengan aksen pita manis di bagian leher dan kancing mutiara halus. Potongannya ringan, tidak menerawang karena sudah dilengkapi furing tipis, dan membuat tampilan langsung terlihat rapi serta anggun.",
-      "imageUrl": "/src/assets/images/prod_ribbon_blouse_1798538888821.jpg",
+      "imageUrl": "/images/prod_ribbon_blouse_1798538888821.jpg",
       "artworkKey": "ribbon_detail_blouse",
       "sizes": [
         "S",
@@ -331,8 +331,8 @@
       "createdAt": "2026-11-14T09:00:00.000Z",
       "updatedAt": "2026-12-29T12:17:48.357Z",
       "variantImages": {
-        "Baby Pink": "/src/assets/images/ribbon_blouse_pink_1798643297775.jpg",
-        "Abu Muda": "/src/assets/images/ribbon_blouse_grey_1798643298188.jpg"
+        "Baby Pink": "/images/ribbon_blouse_pink_1798643297775.jpg",
+        "Abu Muda": "/images/ribbon_blouse_grey_1798643298188.jpg"
       }
     },
     {
@@ -341,7 +341,7 @@
       "category": "Blouse",
       "price": 69000,
       "description": "Blouse peplum dengan jahitan pinggang yang membentuk proporsi tubuh secara natural. Berbahan crepe lembut yang jatuh indah dan mudah dipadukan dengan celana straight ataupun rok midi.",
-      "imageUrl": "/src/assets/images/prod_peplum_blouse_1798539725979.jpg",
+      "imageUrl": "/images/prod_peplum_blouse_1798539725979.jpg",
       "artworkKey": "peplum_casual_blouse",
       "sizes": [
         "S",
@@ -370,8 +370,8 @@
       "createdAt": "2026-11-03T09:00:00.000Z",
       "updatedAt": "2026-12-29T10:38:57.457Z",
       "variantImages": {
-        "Putih Bersih": "/src/assets/images/cq04_white_1798643553280.jpg",
-        "Moka Muda": "/src/assets/images/cq04_mocha_1798643554866.jpg"
+        "Putih Bersih": "/images/cq04_white_1798643553280.jpg",
+        "Moka Muda": "/images/cq04_mocha_1798643554866.jpg"
       }
     },
     {
@@ -380,7 +380,7 @@
       "category": "Blouse",
       "price": 65000,
       "description": "Atasan blouse feminin dengan detail lengan ruffle bertingkat yang memberi kesan segar saat bergerak. Bahan rayon twill adem sehingga nyaman digunakan di cuaca tropis sepanjang hari.",
-      "imageUrl": "/src/assets/images/prod_ruffle_blouse_1798539726826.jpg",
+      "imageUrl": "/images/prod_ruffle_blouse_1798539726826.jpg",
       "artworkKey": "ruffle_sleeve_blouse",
       "sizes": [
         "S",
@@ -410,8 +410,8 @@
       "createdAt": "2026-11-11T09:00:00.000Z",
       "updatedAt": "2026-12-29T10:38:57.457Z",
       "variantImages": {
-        "Krem Susu": "/src/assets/images/cq05_cream_milk_1798643570919.jpg",
-        "Cokelat Susu": "/src/assets/images/cq05_milk_brown_1798643571188.jpg"
+        "Krem Susu": "/images/cq05_cream_milk_1798643570919.jpg",
+        "Cokelat Susu": "/images/cq05_milk_brown_1798643571188.jpg"
       }
     },
     {
@@ -420,7 +420,7 @@
       "category": "Kemeja",
       "price": 85000,
       "description": "Kemeja oversized bermotif garis vertikal kontras yang ikonik. Berbahan katun oxford lembut yang breathable, dilengkapi saku dada fungsional dan potongan santai untuk gaya OOTD effortless.",
-      "imageUrl": "/src/assets/images/prod_stripe_shirt_1798538889540.jpg",
+      "imageUrl": "/images/prod_stripe_shirt_1798538889540.jpg",
       "artworkKey": "stripe_oversized_shirt",
       "sizes": [
         "All Size",
@@ -450,8 +450,8 @@
       "createdAt": "2026-11-13T09:00:00.000Z",
       "updatedAt": "2026-12-29T10:38:57.457Z",
       "variantImages": {
-        "Garis Biru Putih": "/src/assets/images/cq06_stripe_blue_1798643572992.jpg",
-        "Garis Sage Putih": "/src/assets/images/cq06_stripe_sage_1798643573579.jpg"
+        "Garis Biru Putih": "/images/cq06_stripe_blue_1798643572992.jpg",
+        "Garis Sage Putih": "/images/cq06_stripe_sage_1798643573579.jpg"
       }
     },
     {
@@ -460,7 +460,7 @@
       "category": "Kemeja",
       "price": 79000,
       "description": "Kemeja kerja wanita berpotongan klasik dengan kerah tegak rapi dan jahitan presisi. Menggunakan katun stretch anti-kusut yang memberi kebebasan bergerak sekaligus tampilan profesional.",
-      "imageUrl": "/src/assets/images/prod_classic_office_shirt_1798539725929.jpg",
+      "imageUrl": "/images/prod_classic_office_shirt_1798539725929.jpg",
       "artworkKey": "classic_office_shirt",
       "sizes": [
         "S",
@@ -490,8 +490,8 @@
       "createdAt": "2026-11-01T09:00:00.000Z",
       "updatedAt": "2026-12-29T10:38:57.457Z",
       "variantImages": {
-        "Hitam Elegan": "/src/assets/images/cq07_black_1798643574499.jpg",
-        "Rose Taupe": "/src/assets/images/cq07_rose_taupe_1798643574273.jpg"
+        "Hitam Elegan": "/images/cq07_black_1798643574499.jpg",
+        "Rose Taupe": "/images/cq07_rose_taupe_1798643574273.jpg"
       }
     },
     {
@@ -500,7 +500,7 @@
       "category": "Kemeja",
       "price": 69000,
       "description": "Kemeja katun harian yang wajib dimiliki di lemari pakaian. Tekstur lembut, ringan, dan menyerap keringat dengan baik, mudah dijadikan atasan utama ataupun outer terbuka.",
-      "imageUrl": "/src/assets/images/prod_basic_cotton_shirt_1798539729437.jpg",
+      "imageUrl": "/images/prod_basic_cotton_shirt_1798539729437.jpg",
       "artworkKey": "basic_cotton_shirt",
       "sizes": [
         "S",
@@ -530,8 +530,8 @@
       "createdAt": "2026-10-28T09:00:00.000Z",
       "updatedAt": "2026-12-29T10:38:57.457Z",
       "variantImages": {
-        "Merah Muda Muda": "/src/assets/images/cq08_light_pink_1798643589759.jpg",
-        "Abu Netral": "/src/assets/images/cq08_neutral_grey_1798643590054.jpg"
+        "Merah Muda Muda": "/images/cq08_light_pink_1798643589759.jpg",
+        "Abu Netral": "/images/cq08_neutral_grey_1798643590054.jpg"
       }
     },
     {
@@ -540,7 +540,7 @@
       "category": "Kemeja",
       "price": 75000,
       "description": "Kemeja kasual ala Korea dengan bahu jatuh (drop shoulder) dan kancing bernuansa mutiara lembut. Ideal dipadukan bersama kulot atau rok plisket untuk tampilan kuliah yang stylish.",
-      "imageUrl": "/src/assets/images/prod_korean_casual_shirt_1798539727226.jpg",
+      "imageUrl": "/images/prod_korean_casual_shirt_1798539727226.jpg",
       "artworkKey": "korean_casual_shirt",
       "sizes": [
         "All Size",
@@ -569,8 +569,8 @@
       "createdAt": "2026-11-09T09:00:00.000Z",
       "updatedAt": "2026-12-29T10:38:57.457Z",
       "variantImages": {
-        "Putih Tulang": "/src/assets/images/cq09_ivory_1798643590036.jpg",
-        "Pink Pastel": "/src/assets/images/cq09_pastel_pink_1798643589993.jpg"
+        "Putih Tulang": "/images/cq09_ivory_1798643590036.jpg",
+        "Pink Pastel": "/images/cq09_pastel_pink_1798643589993.jpg"
       }
     },
     {
@@ -579,7 +579,7 @@
       "category": "Cardigan",
       "price": 109000,
       "description": "Cardigan rajut halus dengan kancing mutiara elegan dan ujung rib rapi. Benang rajut premium terasa lembut di kulit, hangat tanpa membuat gerah di ruangan ber-AC.",
-      "imageUrl": "/src/assets/images/prod_soft_cardigan_1798538890519.jpg",
+      "imageUrl": "/images/prod_soft_cardigan_1798538890519.jpg",
       "artworkKey": "soft_knit_cardigan",
       "sizes": [
         "All Size",
@@ -608,8 +608,8 @@
       "createdAt": "2026-11-14T09:00:00.000Z",
       "updatedAt": "2026-12-29T10:38:57.457Z",
       "variantImages": {
-        "Krem Lembut": "/src/assets/images/cq10_cream_1798643591151.jpg",
-        "Cokelat Taupe": "/src/assets/images/cq10_taupe_brown_1798643590314.jpg"
+        "Krem Lembut": "/images/cq10_cream_1798643591151.jpg",
+        "Cokelat Taupe": "/images/cq10_taupe_brown_1798643590314.jpg"
       }
     },
     {
@@ -618,7 +618,7 @@
       "category": "Cardigan",
       "price": 89000,
       "description": "Cardigan rajut potongan cropped dengan leher V manis dan deretan kancing kontras. Cocok dipadukan bersama celana high waist untuk menampilkan siluet kaki yang lebih jenjang.",
-      "imageUrl": "/src/assets/images/prod_cropped_cardigan_1798539946498.jpg",
+      "imageUrl": "/images/prod_cropped_cardigan_1798539946498.jpg",
       "artworkKey": "cropped_button_cardigan",
       "sizes": [
         "S",
@@ -647,8 +647,8 @@
       "createdAt": "2026-11-07T09:00:00.000Z",
       "updatedAt": "2026-12-29T10:38:57.457Z",
       "variantImages": {
-        "Ivory": "/src/assets/images/cq11_ivory_1798643749840.jpg",
-        "Charcoal Lembut": "/src/assets/images/cq11_charcoal_1798643748687.jpg"
+        "Ivory": "/images/cq11_ivory_1798643749840.jpg",
+        "Charcoal Lembut": "/images/cq11_charcoal_1798643748687.jpg"
       }
     },
     {
@@ -657,7 +657,7 @@
       "category": "Cardigan",
       "price": 99000,
       "description": "Cardigan rajut panjang sedang dengan dua saku tempel praktis di depan. Sangat cocok dipakai sebagai outer harian untuk suasana kampus atau bersantai di kafe favorit.",
-      "imageUrl": "/src/assets/images/prod_daily_cardigan_1798539946732.jpg",
+      "imageUrl": "/images/prod_daily_cardigan_1798539946732.jpg",
       "artworkKey": "daily_knit_cardigan",
       "sizes": [
         "All Size",
@@ -686,8 +686,8 @@
       "createdAt": "2026-10-30T09:00:00.000Z",
       "updatedAt": "2026-12-29T10:38:57.457Z",
       "variantImages": {
-        "Rose Clay": "/src/assets/images/cq12_rose_clay_1798643749609.jpg",
-        "Sage Abu": "/src/assets/images/cq12_sage_grey_1798643748665.jpg"
+        "Rose Clay": "/images/cq12_rose_clay_1798643749609.jpg",
+        "Sage Abu": "/images/cq12_sage_grey_1798643748665.jpg"
       }
     },
     {
@@ -696,7 +696,7 @@
       "category": "Atasan",
       "price": 55000,
       "description": "Atasan rajut rib halus dengan garis minimalis yang elastis dan nyaman mengikuti bentuk tubuh. Mudah dipakai sendiri maupun sebagai lapisan dalam di bawah blazer atau cardigan.",
-      "imageUrl": "/src/assets/images/prod_minimalist_knit_top_1798539571384.jpg",
+      "imageUrl": "/images/prod_minimalist_knit_top_1798539571384.jpg",
       "artworkKey": "minimalist_knit_top",
       "sizes": [
         "S",
@@ -725,8 +725,8 @@
       "createdAt": "2026-11-11T09:00:00.000Z",
       "updatedAt": "2026-12-29T10:38:57.457Z",
       "variantImages": {
-        "Soft Pink": "/src/assets/images/cq13_soft_pink_1798643751410.jpg",
-        "Hitam Matte": "/src/assets/images/cq13_matte_black_1798643750011.jpg"
+        "Soft Pink": "/images/cq13_soft_pink_1798643751410.jpg",
+        "Hitam Matte": "/images/cq13_matte_black_1798643750011.jpg"
       }
     },
     {
@@ -735,7 +735,7 @@
       "category": "Atasan",
       "price": 39000,
       "description": "Atasan katun combed premium dengan potongan leher perahu halus dan jahitan tepi yang rapi. Pilihan andalan untuk gaya harian yang sederhana, bersih, dan selalu rapi.",
-      "imageUrl": "/src/assets/images/prod_basic_daily_top_1798539946313.jpg",
+      "imageUrl": "/images/prod_basic_daily_top_1798539946313.jpg",
       "artworkKey": "basic_daily_top",
       "sizes": [
         "S",
@@ -765,8 +765,8 @@
       "createdAt": "2026-10-24T09:00:00.000Z",
       "updatedAt": "2026-12-29T10:38:57.457Z",
       "variantImages": {
-        "Blush Lembut": "/src/assets/images/cq14_soft_blush_1798643770602.jpg",
-        "Abu Muda": "/src/assets/images/cq14_light_grey_1798643769415.jpg"
+        "Blush Lembut": "/images/cq14_soft_blush_1798643770602.jpg",
+        "Abu Muda": "/images/cq14_light_grey_1798643769415.jpg"
       }
     },
     {
@@ -775,7 +775,7 @@
       "category": "Atasan",
       "price": 59000,
       "description": "Atasan dengan kerah kotak (square neck) elegan yang mempertegas tampilan leher secara proporsional. Menggunakan bahan knit katun padat sehingga rapi dan nyaman dipakai sepanjang hari.",
-      "imageUrl": "/src/assets/images/prod_square_neck_top_1798539949408.jpg",
+      "imageUrl": "/images/prod_square_neck_top_1798539949408.jpg",
       "artworkKey": "square_neck_top",
       "sizes": [
         "S",
@@ -804,8 +804,8 @@
       "createdAt": "2026-11-05T09:00:00.000Z",
       "updatedAt": "2026-12-29T10:38:57.457Z",
       "variantImages": {
-        "Krem Hangat": "/src/assets/images/cq15_warm_cream_1798643772242.jpg",
-        "Hitam Klasik": "/src/assets/images/cq15_classic_black_1798643772123.jpg"
+        "Krem Hangat": "/images/cq15_warm_cream_1798643772242.jpg",
+        "Hitam Klasik": "/images/cq15_classic_black_1798643772123.jpg"
       }
     },
     {
@@ -814,7 +814,7 @@
       "category": "Tunik",
       "price": 85000,
       "description": "Tunik santai berbahan katun rayon jatuh dengan belahan samping halus yang memudahkan langkah. Dirancang rapi dan sopan untuk kuliah, kerja santai, ataupun acara keluarga.",
-      "imageUrl": "/src/assets/images/prod_casual_tunic_1798539572073.jpg",
+      "imageUrl": "/images/prod_casual_tunic_1798539572073.jpg",
       "artworkKey": "casual_daily_tunic",
       "sizes": [
         "S",
@@ -844,8 +844,8 @@
       "createdAt": "2026-10-31T09:00:00.000Z",
       "updatedAt": "2026-12-29T10:38:57.457Z",
       "variantImages": {
-        "Krem Pasir": "/src/assets/images/cq16_sand_cream_1798643772275.jpg",
-        "Sage Lembut": "/src/assets/images/cq16_soft_sage_1798643772425.jpg"
+        "Krem Pasir": "/images/cq16_sand_cream_1798643772275.jpg",
+        "Sage Lembut": "/images/cq16_soft_sage_1798643772425.jpg"
       }
     },
     {
@@ -854,7 +854,7 @@
       "category": "Tunik",
       "price": 95000,
       "description": "Tunik panjang minimalis dengan kancing tersembunyi (hidden placket) dan lipit belakang elegan. Memberikan siluet jenjang, bersih, dan sangat nyaman dipakai dengan celana kulot.",
-      "imageUrl": "/src/assets/images/prod_long_basic_tunic_1798539949479.jpg",
+      "imageUrl": "/images/prod_long_basic_tunic_1798539949479.jpg",
       "artworkKey": "long_basic_tunic",
       "sizes": [
         "M",
@@ -883,8 +883,8 @@
       "createdAt": "2026-11-08T09:00:00.000Z",
       "updatedAt": "2026-12-29T10:38:57.457Z",
       "variantImages": {
-        "Cokelat Susu": "/src/assets/images/cq17_milk_brown_1798643773244.jpg",
-        "Dusty Rose": "/src/assets/images/cq17_dusty_rose_1798643773370.jpg"
+        "Cokelat Susu": "/images/cq17_milk_brown_1798643773244.jpg",
+        "Dusty Rose": "/images/cq17_dusty_rose_1798643773370.jpg"
       }
     },
     {
@@ -893,7 +893,7 @@
       "category": "Tunik",
       "price": 99000,
       "description": "Tunik bergaya Korea dengan detail tali serut tipis di bagian pinggang serta kerah lebar manis. Kain katun crinkle ringan menghadirkan tekstur alami yang tidak perlu sering disetrika.",
-      "imageUrl": "/src/assets/images/prod_korean_style_tunic_1798539948387.jpg",
+      "imageUrl": "/images/prod_korean_style_tunic_1798539948387.jpg",
       "artworkKey": "korean_style_tunic",
       "sizes": [
         "All Size",
@@ -922,8 +922,8 @@
       "createdAt": "2026-11-09T09:00:00.000Z",
       "updatedAt": "2026-12-29T10:38:57.457Z",
       "variantImages": {
-        "Krem Gading": "/src/assets/images/cq18_ivory_cream_1798643788194.jpg",
-        "Biru Abu": "/src/assets/images/cq18_blue_grey_1798643789400.jpg"
+        "Krem Gading": "/images/cq18_ivory_cream_1798643788194.jpg",
+        "Biru Abu": "/images/cq18_blue_grey_1798643789400.jpg"
       }
     },
     {
@@ -932,7 +932,7 @@
       "category": "Dress",
       "price": 115000,
       "description": "Midi dress berpotongan A-line bersih dengan garis jahitan princess yang rapi. Bahan katun linen premium terasa dingin, tidak menerawang, dan pas untuk acara siang maupun makan malam santai.",
-      "imageUrl": "/src/assets/images/prod_minimalist_midi_dress_1798540075622.jpg",
+      "imageUrl": "/images/prod_minimalist_midi_dress_1798540075622.jpg",
       "artworkKey": "minimalist_midi_dress",
       "sizes": [
         "S",
@@ -962,8 +962,8 @@
       "createdAt": "2026-11-04T09:00:00.000Z",
       "updatedAt": "2026-12-29T10:38:57.457Z",
       "variantImages": {
-        "Dusty Mauve": "/src/assets/images/cq19_dusty_mauve_1798643789597.jpg",
-        "Hitam Anggun": "/src/assets/images/cq19_elegant_black_1798643789084.jpg"
+        "Dusty Mauve": "/images/cq19_dusty_mauve_1798643789597.jpg",
+        "Hitam Anggun": "/images/cq19_elegant_black_1798643789084.jpg"
       }
     },
     {
@@ -972,7 +972,7 @@
       "category": "Dress",
       "price": 119000,
       "description": "Dress midi beraksen pinggang empire dan lengan pendek mengembang lembut. Menghadirkan kesan manis, ringan, dan segar untuk liburan, arisan, atau hangout bersama sahabat.",
-      "imageUrl": "/src/assets/images/prod_feminine_casual_dress_1798540076758.jpg",
+      "imageUrl": "/images/prod_feminine_casual_dress_1798540076758.jpg",
       "artworkKey": "feminine_casual_dress",
       "sizes": [
         "S",
@@ -1001,8 +1001,8 @@
       "createdAt": "2026-11-10T09:00:00.000Z",
       "updatedAt": "2026-12-29T10:38:57.457Z",
       "variantImages": {
-        "Putih Krem": "/src/assets/images/cq20_cream_white_1798643789579.jpg",
-        "Lavender Muda": "/src/assets/images/cq20_lavender_1798643789533.jpg"
+        "Putih Krem": "/images/cq20_cream_white_1798643789579.jpg",
+        "Lavender Muda": "/images/cq20_lavender_1798643789533.jpg"
       }
     },
     {
@@ -1011,7 +1011,7 @@
       "category": "Dress",
       "price": 129000,
       "description": "Dress midi romantis bermotif bunga kecil dengan perpaduan warna lembut yang serasi. Dilengkapi lengan ruffle manis dan ikat pinggang kain yang dapat disesuaikan.",
-      "imageUrl": "/src/assets/images/prod_floral_dress_1798538890537.jpg",
+      "imageUrl": "/images/prod_floral_dress_1798538890537.jpg",
       "artworkKey": "floral_pattern_dress",
       "sizes": [
         "S",
@@ -1037,7 +1037,7 @@
       "createdAt": "2026-11-13T09:00:00.000Z",
       "updatedAt": "2026-12-29T10:38:57.457Z",
       "variantImages": {
-        "Floral Blush": "/src/assets/images/cq21_floral_blush_1798643999570.jpg"
+        "Floral Blush": "/images/cq21_floral_blush_1798643999570.jpg"
       }
     },
     {
@@ -1046,7 +1046,7 @@
       "category": "Dress",
       "price": 125000,
       "description": "Dress kemeja berkancing penuh dengan ikat pinggang senada yang bisa dilepas. Perpaduan sempurna antara kerapian kemeja klasik dan keanggunan midi dress untuk aktivitas kerja maupun semi-formal.",
-      "imageUrl": "/src/assets/images/prod_shirt_dress_1798540076983.jpg",
+      "imageUrl": "/images/prod_shirt_dress_1798540076983.jpg",
       "artworkKey": "shirt_dress",
       "sizes": [
         "S",
@@ -1076,8 +1076,8 @@
       "createdAt": "2026-10-27T09:00:00.000Z",
       "updatedAt": "2026-12-29T10:38:57.457Z",
       "variantImages": {
-        "Rose Lembut": "/src/assets/images/cq22_soft_rose_1798643998987.jpg",
-        "Putih Bersih": "/src/assets/images/cq22_pure_white_1798644000428.jpg"
+        "Rose Lembut": "/images/cq22_soft_rose_1798643998987.jpg",
+        "Putih Bersih": "/images/cq22_pure_white_1798644000428.jpg"
       }
     },
     {
@@ -1086,7 +1086,7 @@
       "category": "Rok",
       "price": 89000,
       "description": "Rok plisket midi high waist dengan lipatan akordeon simetris yang presisi dan jatuh indah saat berjalan. Bahan silky matte crepe terasa lembut serta dilengkapi ban pinggang rapi.",
-      "imageUrl": "/src/assets/images/prod_pleated_skirt_1798538892292.jpg",
+      "imageUrl": "/images/prod_pleated_skirt_1798538892292.jpg",
       "artworkKey": "elegant_pleated_skirt",
       "sizes": [
         "All Size",
@@ -1115,8 +1115,8 @@
       "createdAt": "2026-11-14T09:00:00.000Z",
       "updatedAt": "2026-12-29T10:38:57.457Z",
       "variantImages": {
-        "Krem Lembut": "/src/assets/images/cq23_soft_cream_1798644001590.jpg",
-        "Hitam Klasik": "/src/assets/images/cq23_classic_black_1798643999761.jpg"
+        "Krem Lembut": "/images/cq23_soft_cream_1798644001590.jpg",
+        "Hitam Klasik": "/images/cq23_classic_black_1798643999761.jpg"
       }
     },
     {
@@ -1125,7 +1125,7 @@
       "category": "Rok",
       "price": 75000,
       "description": "Rok midi siluet A-line berstruktur halus dengan resleting tersembunyi di bagian samping. Memberi ruang gerak lega dan sangat serasi dipadukan dengan knit top ataupun blouse.",
-      "imageUrl": "/src/assets/images/prod_aline_casual_skirt_1798540076146.jpg",
+      "imageUrl": "/images/prod_aline_casual_skirt_1798540076146.jpg",
       "artworkKey": "aline_casual_skirt",
       "sizes": [
         "S",
@@ -1155,8 +1155,8 @@
       "createdAt": "2026-11-02T09:00:00.000Z",
       "updatedAt": "2026-12-29T10:38:57.457Z",
       "variantImages": {
-        "Merah Muda Pastel": "/src/assets/images/cq24_pastel_pink_1798644001818.jpg",
-        "Moka Gelap": "/src/assets/images/cq24_dark_mocha_1798644001946.jpg"
+        "Merah Muda Pastel": "/images/cq24_pastel_pink_1798644001818.jpg",
+        "Moka Gelap": "/images/cq24_dark_mocha_1798644001946.jpg"
       }
     },
     {
@@ -1165,7 +1165,7 @@
       "category": "Rok",
       "price": 69000,
       "description": "Rok midi lurus polos bergaya minimalis dengan belahan belakang halus agar tetap nyaman melangkah. Terbuat dari bahan semi-wool lembut yang tidak mudah kusut untuk pemakaian kerja.",
-      "imageUrl": "/src/assets/images/prod_basic_midi_skirt_1798540076158.jpg",
+      "imageUrl": "/images/prod_basic_midi_skirt_1798540076158.jpg",
       "artworkKey": "basic_midi_skirt",
       "sizes": [
         "S",
@@ -1195,8 +1195,8 @@
       "createdAt": "2026-10-25T09:00:00.000Z",
       "updatedAt": "2026-12-29T10:38:57.457Z",
       "variantImages": {
-        "Hitam Matte": "/src/assets/images/cq25_matte_black_1798644016115.jpg",
-        "Taupe Krem": "/src/assets/images/cq25_taupe_cream_1798644016319.jpg"
+        "Hitam Matte": "/images/cq25_matte_black_1798644016115.jpg",
+        "Taupe Krem": "/images/cq25_taupe_cream_1798644016319.jpg"
       }
     },
     {
@@ -1205,7 +1205,7 @@
       "category": "Celana",
       "price": 95000,
       "description": "Celana panjang wide leg berpinggang tinggi dengan lipit depan (pintuck) rapi yang memberi efek kaki lebih jenjang. Menggunakan bahan semi-wool adem dan lembut untuk gaya kantor maupun kasual.",
-      "imageUrl": "/src/assets/images/prod_wide_leg_pants_1798539571876.jpg",
+      "imageUrl": "/images/prod_wide_leg_pants_1798539571876.jpg",
       "artworkKey": "high_waist_wide_leg_pants",
       "sizes": [
         "S",
@@ -1235,8 +1235,8 @@
       "createdAt": "2026-11-12T09:00:00.000Z",
       "updatedAt": "2026-12-29T10:38:57.457Z",
       "variantImages": {
-        "Hitam Elegan": "/src/assets/images/cq26_elegant_black_1798644018065.jpg",
-        "Rose Brown": "/src/assets/images/cq26_rose_brown_1798644017686.jpg"
+        "Hitam Elegan": "/images/cq26_elegant_black_1798644018065.jpg",
+        "Rose Brown": "/images/cq26_rose_brown_1798644017686.jpg"
       }
     },
     {
@@ -1245,7 +1245,7 @@
       "category": "Celana",
       "price": 85000,
       "description": "Celana lurus sepanjang mata kaki dengan saku miring praktis dan ban pinggang belakang elastis. Nyaman dipakai seharian dari kelas pagi hingga jadwal hangout malam.",
-      "imageUrl": "/src/assets/images/prod_casual_straight_pants_1798540076473.jpg",
+      "imageUrl": "/images/prod_casual_straight_pants_1798540076473.jpg",
       "artworkKey": "casual_straight_pants",
       "sizes": [
         "S",
@@ -1275,8 +1275,8 @@
       "createdAt": "2026-10-29T09:00:00.000Z",
       "updatedAt": "2026-12-29T10:38:57.457Z",
       "variantImages": {
-        "Abu Muda": "/src/assets/images/cq27_light_grey_1798644017928.jpg",
-        "Hitam Klasik": "/src/assets/images/cq27_classic_black_1798644018980.jpg"
+        "Abu Muda": "/images/cq27_light_grey_1798644017928.jpg",
+        "Hitam Klasik": "/images/cq27_classic_black_1798644018980.jpg"
       }
     },
     {
@@ -1285,7 +1285,7 @@
       "category": "Celana",
       "price": 79000,
       "description": "Celana kulot lebar ala Korea yang flowy dan ringan mengikuti setiap langkah. Berbahan crepe premium lembut yang jatuh rapi dan tidak menerawang.",
-      "imageUrl": "/src/assets/images/prod_korean_kulot_pants_1798540255301.jpg",
+      "imageUrl": "/images/prod_korean_kulot_pants_1798540255301.jpg",
       "artworkKey": "korean_kulot_pants",
       "sizes": [
         "All Size",
@@ -1315,8 +1315,8 @@
       "createdAt": "2026-11-11T09:00:00.000Z",
       "updatedAt": "2026-12-29T10:38:57.457Z",
       "variantImages": {
-        "Krem Hangat": "/src/assets/images/cq28_warm_cream_1798644035434.jpg",
-        "Moka Lembut": "/src/assets/images/cq28_soft_mocha_1798644036153.jpg"
+        "Krem Hangat": "/images/cq28_warm_cream_1798644035434.jpg",
+        "Moka Lembut": "/images/cq28_soft_mocha_1798644036153.jpg"
       }
     },
     {
@@ -1325,7 +1325,7 @@
       "category": "Outer",
       "price": 119000,
       "description": "Outer panjang terbuka tanpa kancing dengan potongan jatuh modern dan lipatan kerah halus. Sangat praktis untuk melengkapi kombinasi kemeja, kaos basic, maupun dress midi.",
-      "imageUrl": "/src/assets/images/prod_casual_outer_1798539572804.jpg",
+      "imageUrl": "/images/prod_casual_outer_1798539572804.jpg",
       "artworkKey": "minimalist_casual_outer",
       "sizes": [
         "All Size",
@@ -1354,8 +1354,8 @@
       "createdAt": "2026-11-10T09:00:00.000Z",
       "updatedAt": "2026-12-29T10:38:57.457Z",
       "variantImages": {
-        "Dusty Rose": "/src/assets/images/cq29_dusty_rose_1798644037356.jpg",
-        "Abu Warm": "/src/assets/images/cq29_warm_grey_1798644037718.jpg"
+        "Dusty Rose": "/images/cq29_dusty_rose_1798644037356.jpg",
+        "Abu Warm": "/images/cq29_warm_grey_1798644037718.jpg"
       }
     },
     {
@@ -1364,7 +1364,7 @@
       "category": "Outer",
       "price": 149000,
       "description": "Blazer wanita berstruktur rapi dengan kerah notched lapel, saku flap klasik, serta kancing double-breasted bernuansa emas lembut. Dilengkapi furing halus agar tetap nyaman dipakai bekerja maupun acara presentasi penting.",
-      "imageUrl": "/src/assets/images/prod_womens_blazer_1798539574582.jpg",
+      "imageUrl": "/images/prod_womens_blazer_1798539574582.jpg",
       "artworkKey": "elegant_womens_blazer",
       "sizes": [
         "S",
@@ -1394,8 +1394,8 @@
       "createdAt": "2026-11-13T09:00:00.000Z",
       "updatedAt": "2026-12-29T10:38:57.457Z",
       "variantImages": {
-        "Krem Biscuit": "/src/assets/images/cq30_biscuit_cream_1798644037903.jpg",
-        "Hitam Klasik": "/src/assets/images/cq30_classic_black_1798644035772.jpg"
+        "Krem Biscuit": "/images/cq30_biscuit_cream_1798644037903.jpg",
+        "Hitam Klasik": "/images/cq30_classic_black_1798644035772.jpg"
       }
     }
   ],
@@ -1769,7 +1769,7 @@
       "productId": "cq-03",
       "productName": "Ribbon Detail Blouse",
       "category": "Blouse",
-      "productImage": "/src/assets/images/prod_ribbon_blouse_1798538888821.jpg",
+      "productImage": "/images/prod_ribbon_blouse_1798538888821.jpg",
       "artworkKey": "ribbon_detail_blouse",
       "size": "M",
       "color": "Krem Gading",
@@ -1784,7 +1784,7 @@
       "productId": "cq-23",
       "productName": "Elegant Pleated Skirt",
       "category": "Rok",
-      "productImage": "/src/assets/images/prod_pleated_skirt_1798538892292.jpg",
+      "productImage": "/images/prod_pleated_skirt_1798538892292.jpg",
       "artworkKey": "elegant_pleated_skirt",
       "size": "All Size",
       "color": "Dusty Mauve",
@@ -1799,7 +1799,7 @@
       "productId": "cq-21",
       "productName": "Floral Pattern Dress",
       "category": "Dress",
-      "productImage": "/src/assets/images/prod_floral_dress_1798538890537.jpg",
+      "productImage": "/images/prod_floral_dress_1798538890537.jpg",
       "artworkKey": "floral_pattern_dress",
       "size": "M",
       "color": "Floral Krem Rose",
@@ -1814,7 +1814,7 @@
       "productId": "cq-10",
       "productName": "Soft Knit Cardigan",
       "category": "Cardigan",
-      "productImage": "/src/assets/images/prod_soft_cardigan_1798538890519.jpg",
+      "productImage": "/images/prod_soft_cardigan_1798538890519.jpg",
       "artworkKey": "soft_knit_cardigan",
       "size": "All Size",
       "color": "Baby Pink",
@@ -1829,7 +1829,7 @@
       "productId": "cq-06",
       "productName": "Stripe Oversized Shirt",
       "category": "Kemeja",
-      "productImage": "/src/assets/images/prod_stripe_shirt_1798538889540.jpg",
+      "productImage": "/images/prod_stripe_shirt_1798538889540.jpg",
       "artworkKey": "stripe_oversized_shirt",
       "size": "L",
       "color": "Garis Pink Putih",
@@ -1844,7 +1844,7 @@
       "productId": "cq-26",
       "productName": "High Waist Wide Leg Pants",
       "category": "Celana",
-      "productImage": "/src/assets/images/prod_wide_leg_pants_1798539571876.jpg",
+      "productImage": "/images/prod_wide_leg_pants_1798539571876.jpg",
       "artworkKey": "high_waist_wide_leg_pants",
       "size": "M",
       "color": "Krem Ivory",
@@ -1859,7 +1859,7 @@
       "productId": "cq-30",
       "productName": "Elegant Women's Blazer",
       "category": "Outer",
-      "productImage": "/src/assets/images/prod_womens_blazer_1798539574582.jpg",
+      "productImage": "/images/prod_womens_blazer_1798539574582.jpg",
       "artworkKey": "elegant_womens_blazer",
       "size": "M",
       "color": "Blush Taupe",
@@ -1874,7 +1874,7 @@
       "productId": "cq-13",
       "productName": "Minimalist Knit Top",
       "category": "Atasan",
-      "productImage": "/src/assets/images/prod_minimalist_knit_top_1798539571384.jpg",
+      "productImage": "/images/prod_minimalist_knit_top_1798539571384.jpg",
       "artworkKey": "minimalist_knit_top",
       "size": "M",
       "color": "Krem Vanilla",
@@ -1889,7 +1889,7 @@
       "productId": "cq-02",
       "productName": "Puff Sleeve Blouse",
       "category": "Blouse",
-      "productImage": "/src/assets/images/prod_puff_blouse_1798539570799.jpg",
+      "productImage": "/images/prod_puff_blouse_1798539570799.jpg",
       "artworkKey": "puff_sleeve_blouse",
       "size": "S",
       "color": "Dusty Rose",
@@ -1904,7 +1904,7 @@
       "productId": "cq-28",
       "productName": "Korean Kulot Pants",
       "category": "Celana",
-      "productImage": "/src/assets/images/prod_korean_kulot_pants_1798540255301.jpg",
+      "productImage": "/images/prod_korean_kulot_pants_1798540255301.jpg",
       "artworkKey": "korean_kulot_pants",
       "size": "All Size",
       "color": "Dusty Pink",
@@ -1949,7 +1949,7 @@
       "productId": "cq-01",
       "productName": "Basic Korean Blouse",
       "category": "Blouse",
-      "productImage": "/src/assets/images/prod_basic_korean_blouse_1798539725279.jpg",
+      "productImage": "/images/prod_basic_korean_blouse_1798539725279.jpg",
       "artworkKey": "basic_korean_blouse",
       "size": "M",
       "color": "Putih Tulang",
@@ -1964,7 +1964,7 @@
       "productId": "cq-23",
       "productName": "Elegant Pleated Skirt",
       "category": "Rok",
-      "productImage": "/src/assets/images/prod_pleated_skirt_1798538892292.jpg",
+      "productImage": "/images/prod_pleated_skirt_1798538892292.jpg",
       "artworkKey": "elegant_pleated_skirt",
       "size": "All Size",
       "color": "Dusty Mauve",
@@ -1979,7 +1979,7 @@
       "productId": "cq-21",
       "productName": "Floral Pattern Dress",
       "category": "Dress",
-      "productImage": "/src/assets/images/prod_floral_dress_1798538890537.jpg",
+      "productImage": "/images/prod_floral_dress_1798538890537.jpg",
       "artworkKey": "floral_pattern_dress",
       "size": "M",
       "color": "Floral Krem Rose",
@@ -1994,7 +1994,7 @@
       "productId": "cq-10",
       "productName": "Soft Knit Cardigan",
       "category": "Cardigan",
-      "productImage": "/src/assets/images/prod_soft_cardigan_1798538890519.jpg",
+      "productImage": "/images/prod_soft_cardigan_1798538890519.jpg",
       "artworkKey": "soft_knit_cardigan",
       "size": "L",
       "color": "Baby Pink",
@@ -2009,7 +2009,7 @@
       "productId": "cq-06",
       "productName": "Stripe Oversized Shirt",
       "category": "Kemeja",
-      "productImage": "/src/assets/images/prod_stripe_shirt_1798538889540.jpg",
+      "productImage": "/images/prod_stripe_shirt_1798538889540.jpg",
       "artworkKey": "stripe_oversized_shirt",
       "size": "L",
       "color": "Garis Pink Putih",
@@ -2024,7 +2024,7 @@
       "productId": "cq-26",
       "productName": "High Waist Wide Leg Pants",
       "category": "Celana",
-      "productImage": "/src/assets/images/prod_wide_leg_pants_1798539571876.jpg",
+      "productImage": "/images/prod_wide_leg_pants_1798539571876.jpg",
       "artworkKey": "high_waist_wide_leg_pants",
       "size": "M",
       "color": "Krem Ivory",
@@ -2039,7 +2039,7 @@
       "productId": "cq-30",
       "productName": "Elegant Women's Blazer",
       "category": "Outer",
-      "productImage": "/src/assets/images/prod_womens_blazer_1798539574582.jpg",
+      "productImage": "/images/prod_womens_blazer_1798539574582.jpg",
       "artworkKey": "elegant_womens_blazer",
       "size": "M",
       "color": "Blush Taupe",
@@ -2054,7 +2054,7 @@
       "productId": "cq-13",
       "productName": "Minimalist Knit Top",
       "category": "Atasan",
-      "productImage": "/src/assets/images/prod_minimalist_knit_top_1798539571384.jpg",
+      "productImage": "/images/prod_minimalist_knit_top_1798539571384.jpg",
       "artworkKey": "minimalist_knit_top",
       "size": "S",
       "color": "Krem Vanilla",
@@ -2069,7 +2069,7 @@
       "productId": "cq-18",
       "productName": "Korean Style Tunic",
       "category": "Tunik",
-      "productImage": "/src/assets/images/prod_korean_style_tunic_1798539948387.jpg",
+      "productImage": "/images/prod_korean_style_tunic_1798539948387.jpg",
       "artworkKey": "korean_style_tunic",
       "size": "L",
       "color": "Blush Pink",
@@ -2084,7 +2084,7 @@
       "productId": "cq-28",
       "productName": "Korean Kulot Pants",
       "category": "Celana",
-      "productImage": "/src/assets/images/prod_korean_kulot_pants_1798540255301.jpg",
+      "productImage": "/images/prod_korean_kulot_pants_1798540255301.jpg",
       "artworkKey": "korean_kulot_pants",
       "size": "M",
       "color": "Dusty Pink",
@@ -2099,7 +2099,7 @@
       "productId": "cq-03",
       "productName": "Ribbon Detail Blouse",
       "category": "Blouse",
-      "productImage": "/src/assets/images/prod_ribbon_blouse_1798538888821.jpg",
+      "productImage": "/images/prod_ribbon_blouse_1798538888821.jpg",
       "artworkKey": "ribbon_detail_blouse",
       "size": "S",
       "color": "Krem Gading",
@@ -2114,7 +2114,7 @@
       "productId": "cq-24",
       "productName": "A-Line Casual Skirt",
       "category": "Rok",
-      "productImage": "/src/assets/images/prod_aline_casual_skirt_1798540076146.jpg",
+      "productImage": "/images/prod_aline_casual_skirt_1798540076146.jpg",
       "artworkKey": "aline_casual_skirt",
       "size": "M",
       "color": "Krem Susu",
@@ -2129,7 +2129,7 @@
       "productId": "cq-14",
       "productName": "Basic Daily Top",
       "category": "Atasan",
-      "productImage": "/src/assets/images/prod_basic_daily_top_1798539946313.jpg",
+      "productImage": "/images/prod_basic_daily_top_1798539946313.jpg",
       "artworkKey": "basic_daily_top",
       "size": "M",
       "color": "Putih Susu",
@@ -2144,7 +2144,7 @@
       "productId": "cq-22",
       "productName": "Shirt Dress",
       "category": "Dress",
-      "productImage": "/src/assets/images/prod_shirt_dress_1798540076983.jpg",
+      "productImage": "/images/prod_shirt_dress_1798540076983.jpg",
       "artworkKey": "shirt_dress",
       "size": "M",
       "color": "Sand Taupe",
@@ -2159,7 +2159,7 @@
       "productId": "cq-11",
       "productName": "Cropped Button Cardigan",
       "category": "Cardigan",
-      "productImage": "/src/assets/images/prod_cropped_cardigan_1798539946498.jpg",
+      "productImage": "/images/prod_cropped_cardigan_1798539946498.jpg",
       "artworkKey": "cropped_button_cardigan",
       "size": "S",
       "color": "Dusty Pink",
@@ -2174,7 +2174,7 @@
       "productId": "cq-02",
       "productName": "Puff Sleeve Blouse",
       "category": "Blouse",
-      "productImage": "/src/assets/images/prod_puff_blouse_1798539570799.jpg",
+      "productImage": "/images/prod_puff_blouse_1798539570799.jpg",
       "artworkKey": "puff_sleeve_blouse",
       "size": "M",
       "color": "Dusty Rose",
@@ -2189,7 +2189,7 @@
       "productId": "cq-16",
       "productName": "Casual Daily Tunic",
       "category": "Tunik",
-      "productImage": "/src/assets/images/prod_casual_tunic_1798539572073.jpg",
+      "productImage": "/images/prod_casual_tunic_1798539572073.jpg",
       "artworkKey": "casual_daily_tunic",
       "size": "L",
       "color": "Soft Mauve",
@@ -2204,7 +2204,7 @@
       "productId": "cq-14",
       "productName": "Basic Daily Top",
       "category": "Atasan",
-      "productImage": "/src/assets/images/prod_basic_daily_top_1798539946313.jpg",
+      "productImage": "/images/prod_basic_daily_top_1798539946313.jpg",
       "artworkKey": "basic_daily_top",
       "size": "S",
       "color": "Putih Susu",
@@ -2219,7 +2219,7 @@
       "productId": "cq-29",
       "productName": "Minimalist Casual Outer",
       "category": "Outer",
-      "productImage": "/src/assets/images/prod_casual_outer_1798539572804.jpg",
+      "productImage": "/images/prod_casual_outer_1798539572804.jpg",
       "artworkKey": "minimalist_casual_outer",
       "size": "All Size",
       "color": "Oat Krem",
@@ -2234,7 +2234,7 @@
       "productId": "cq-07",
       "productName": "Classic Office Shirt",
       "category": "Kemeja",
-      "productImage": "/src/assets/images/prod_classic_office_shirt_1798539725929.jpg",
+      "productImage": "/images/prod_classic_office_shirt_1798539725929.jpg",
       "artworkKey": "classic_office_shirt",
       "size": "M",
       "color": "Putih Klasik",
@@ -2249,7 +2249,7 @@
       "productId": "cq-03",
       "productName": "Ribbon Detail Blouse",
       "category": "Blouse",
-      "productImage": "/src/assets/images/prod_ribbon_blouse_1798538888821.jpg",
+      "productImage": "/images/prod_ribbon_blouse_1798538888821.jpg",
       "artworkKey": "ribbon_detail_blouse",
       "size": "M",
       "color": "Krem Gading",
@@ -2264,7 +2264,7 @@
       "productId": "cq-19",
       "productName": "Minimalist Midi Dress",
       "category": "Dress",
-      "productImage": "/src/assets/images/prod_minimalist_midi_dress_1798540075622.jpg",
+      "productImage": "/images/prod_minimalist_midi_dress_1798540075622.jpg",
       "artworkKey": "minimalist_midi_dress",
       "size": "S",
       "color": "Krem Alabaster",
@@ -2279,7 +2279,7 @@
       "productId": "cq-06",
       "productName": "Stripe Oversized Shirt",
       "category": "Kemeja",
-      "productImage": "/src/assets/images/prod_stripe_shirt_1798538889540.jpg",
+      "productImage": "/images/prod_stripe_shirt_1798538889540.jpg",
       "artworkKey": "stripe_oversized_shirt",
       "size": "M",
       "color": "Garis Pink Putih",
@@ -2294,7 +2294,7 @@
       "productId": "cq-25",
       "productName": "Basic Midi Skirt",
       "category": "Rok",
-      "productImage": "/src/assets/images/prod_basic_midi_skirt_1798540076158.jpg",
+      "productImage": "/images/prod_basic_midi_skirt_1798540076158.jpg",
       "artworkKey": "basic_midi_skirt",
       "size": "M",
       "color": "Abu Warm",
